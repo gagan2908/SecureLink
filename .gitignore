@@ -1,0 +1,33 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary / backup files
+*.tmp
+*.bak
+src/app_v1_backup.py
+src/app_v2_backup.py
+
+# Build/cache
+build/
+dist/
+*.egg-info/
+
+# Local logs
+*.log
+
+# Secrets
+.env
+.env.*
